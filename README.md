@@ -1,4 +1,4 @@
-# 👋 Halo, saya Xerlace250505
+# 👋 Halo, saya Xerlace Studio
 
 [![GitHub followers](https://img.shields.io/github/followers/Xerlace250505?style=for-the-badge&logo=github)](https://github.com/Xerlace250505)
 [![Profile views](https://komarev.com/ghpvc/?username=Xerlace250505&style=for-the-badge&color=0e75b6)](https://github.com/Xerlace250505)
@@ -64,14 +64,14 @@ Saya adalah pengembang yang terus belajar dan membangun solusi melalui teknologi
 
 > Bagian ini dapat diperbarui dengan tautan ke proyek terbaik Anda.
 
-- **[Nama Proyek](https://github.com/Xerlace250505)** — Deskripsi singkat mengenai tujuan dan fitur utama.
-- **[Nama Proyek](https://github.com/Xerlace250505)** — Deskripsi singkat mengenai tujuan dan fitur utama.
-- **[Nama Proyek](https://github.com/Xerlace250505)** — Deskripsi singkat mengenai tujuan dan fitur utama.
+- **[Gateway Api AI Agrerator Web](https://xerlace.web.id)** — No Description.
+- **[Growtopia Private Server](https://growxer.biz.id)** — No Description.
+- **[AutoPost Wa,Discord,Tele](https://streamx.my.id)** — No Description.
 
 ## 📫 Hubungi Saya
 
 - GitHub: [@Xerlace250505](https://github.com/Xerlace250505)
-- Email atau LinkedIn dapat ditambahkan di sini
+- Email: [randi@xerlace.web.id]
 
 ---
 
